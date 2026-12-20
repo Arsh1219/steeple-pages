@@ -67,7 +67,7 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid #E6E0D9;
 <header><nav><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav></header>
 <main>
 <h1>Privacy Policy for Bible Verse</h1>
-<p><strong>Last updated: 11 October 2026</strong></p>
+<p><strong>Last updated: 14 December 2026</strong></p>
 <p>Bible Verse is operated by Billionweb. This page explains what happens to information when you use Bible Verse: what stays on your iPhone, what leaves it, who receives it, and how to delete it.</p>
 <h2>The short version</h2>
 <ul>
@@ -146,16 +146,30 @@ footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid #E6E0D9;
 <p><strong>What they receive:</strong> an identifier for your copy of the app (Apple's identifier for vendor, and each service's own install ID), your IP address, device model and operating system version, app version, the time of the install and of each app open, and the trial and subscription events above with their price. They do not receive your name, your email, anything you write, your setup answers or your chat.</p>
 <p><strong>The advertising identifier (IDFA):</strong> right after the first screen, iOS asks whether Bible Verse may track you. Only if you choose <strong>Allow</strong> does the app read your advertising identifier and pass it to these services. If you choose <strong>Ask App Not to Track</strong>, the identifier is never read, Meta's SDK does not collect it, and Meta limits how it uses the data from your copy of the app. Adjust still reports your install and subscription events to Meta and TikTok, without the advertising identifier, so they can count in aggregate how many installs and subscriptions their ads produced. You can change your answer at any time in iOS Settings, Privacy &amp; Security, Tracking.</p>
 <p><strong>Turning measurement off:</strong> in Bible Verse, open Settings and turn off <strong>Marketing &amp; analytics</strong>. Adjust then stops sharing your install and subscription events with Meta and TikTok entirely, Meta limits how it uses the data its SDK sends, and Google stops using your statistics for ad measurement. Turn it back on to undo this.</p>
-<p>These services act under their own privacy policies for this data: <a href="https://www.adjust.com/terms/privacy-policy/">Adjust</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a> and <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok</a>.</p>
+<p>These services act under their own privacy policies for this data: <a href="https://www.adjust.com/terms/privacy-policy/">Adjust</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>, <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok</a> and, on Android, <a href="https://policies.google.com/privacy">Google</a>.</p>
 <h2>Other services the app uses</h2>
 <ul>
 <li><strong>Firebase App Check</strong> sends an Apple device attestation with each request to our server, proving the request comes from a genuine copy of Bible Verse. It does not identify you.</li>
 <li><strong>Firebase Remote Config</strong> downloads settings such as free limits and screen order. It uses a Firebase installation ID and does not identify you.</li>
-<li><strong>Reminders and alarms</strong> are local notifications scheduled on your iPhone. We have no server that sends you notifications.</li>
+<li><strong>Reminders and alarms</strong> are local notifications scheduled on your iPhone. They never pass through our server.</li>
+<li><strong>Payment problem messages:</strong> if you have a subscription and allow notifications, the app sends our server your iPhone's notification address from Apple (a push token), your purchase ID from RevenueCat and your time zone. We use them for one thing only: when Apple tells us it could not take a subscription payment, we send you up to four notifications over two weeks so you can update your payment details. We delete a push token as soon as Apple reports it no longer works, and you can turn these messages off by turning off notifications for Bible Verse in your iPhone settings.</li>
 <li><strong>Prayer Lock</strong>, when available, uses Apple's Screen Time framework. Apple does not give apps a record of which apps you use, and your Prayer Lock choices stay on your iPhone.</li>
 </ul>
+<h2>On Android</h2>
+<p>Bible Verse is also on Google Play. On an Android phone everything above applies, with these differences:</p>
+<ul>
+<li><strong>Advertising measurement</strong> works as described in the "Advertising measurement" section, with Adjust and Meta's SDK, and we also advertise on Google Ads. Android does not ask permission to track. In place of Apple's identifier, the app reads your phone's <strong>advertising ID</strong> and passes it to Adjust, Meta and Google (through Google Analytics for Firebase) to learn which ad led to your install, together with the install referrer Google Play provides. <strong>Marketing &amp; analytics</strong> in Settings is on when you first open the app, and off if your phone is set to a country in the European Economic Area, the United Kingdom or Switzerland, where we ask you first. Turning it off stops Adjust sharing your events with ad networks, stops Meta reading the advertising ID and limits its use of your data, and stops Google using your statistics for ads. You can also reset or delete your advertising ID in your phone's settings, under Privacy, Ads (the exact place differs by phone).</li>
+<li><strong>Purchases</strong> are processed by Google Play. We never see your card details. RevenueCat receives the purchase token Google Play issues, in place of an Apple receipt.</li>
+<li><strong>Sign in</strong> is with Google only.</li>
+<li><strong>Firebase App Check</strong> uses Google Play Integrity in place of Apple's attestation, to prove requests to our server come from a genuine copy of the app. It does not identify you.</li>
+<li><strong>Dictation</strong> in chat uses your phone's speech recognition service (on most phones, Google's), under that provider's privacy policy. Only the text you choose to send becomes a chat message.</li>
+<li><strong>Reading aloud</strong> with the Default voice uses your phone's own text to speech engine, and nothing is sent to us.</li>
+<li><strong>Widgets, wallpapers and the screen saver</strong> read your verses from the app's own storage on the phone. When you choose a verse wallpaper, the app sets it on your Home Screen or Lock Screen itself and can change it on the schedule you pick. Nothing about this leaves your phone.</li>
+<li><strong>Payment problem messages</strong> are not sent on Android: Google Play tells you about a failed payment itself.</li>
+<li>Your data is stored on your Android phone where this policy says iPhone, and deleting the app deletes it.</li>
+</ul>
 <h2>Children</h2>
-<p>Bible Verse is written for adults. It is not directed at children and is not in the App Store Kids Category. We do not knowingly collect personal information from children under 13. If you believe a child has created an account, write to us and we will delete it.</p>
+<p>Bible Verse is for readers 13 and over. It is not directed at children and is not in the App Store Kids Category. We do not knowingly collect personal information from children under 13. If you believe a child has created an account, write to us and we will delete it.</p>
 <h2>Deleting your data</h2>
 <p><strong>In the app:</strong> Settings, Account, Delete account. This permanently deletes your synced data, your subscription status record and your account from our systems straight away. If you signed in with Apple, the app also asks Apple to revoke Bible Verse's access. Deleting your account does not cancel a subscription, because the subscription belongs to your Apple ID: cancel it in your Apple subscription settings.</p>
 <p><strong>Signing out</strong> removes your account from the device but keeps your synced copy, so you can sign in again later.</p>
